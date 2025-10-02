@@ -1,0 +1,11 @@
+name: Sample CI pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say hello
+        run: echo "hello from CI pipeline"
